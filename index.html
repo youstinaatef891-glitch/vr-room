@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+    <!-- Floor -->
+    <a-plane position="0 0 -2" rotation="-90 0 0" width="6" height="6" color="#C9A27A"></a-plane>
+
+    <!-- Walls (back wall colour changed from #EFE6D5 to #8A9A7B) -->
+    <a-box id="back-wall"  position="0 1.5 -5" width="6"   height="3" depth="0.1" color="#8A9A7B"></a-box>
+    <a-box id="left-wall"  position="-3 1.5 -2" width="0.1" height="3" depth="6"  color="#E3D3B8"></a-box>
+    <a-box id="right-wall" position="3 1.5 -2"  width="0.1" height="3" depth="6"  color="#E3D3B8"></a-box>
+
+    <!-- Red chair (moved from "0 0 -2") -->
+    <a-entity id="chair" position="1 0 -2">
+      <a-entity rotation="0 -35 0">
+        <a-box position="0 0.45 0"     width="0.7"  height="0.12" depth="0.7"  color="#B3261E"></a-box>
+        <a-box position="0 0.9 -0.31"  width="0.7"  height="0.8"  depth="0.1"  color="#9E1F18"></a-box>
+        <a-box position="-0.39 0.66 0" width="0.1"  height="0.08" depth="0.7"  color="#8C1C16"></a-box>
+        <a-box position="0.39 0.66 0"  width="0.1"  height="0.08" depth="0.7"  color="#8C1C16"></a-box>
+        <a-box position="-0.3 0.2 -0.3" width="0.08" height="0.4" depth="0.08" color="#4A2E20"></a-box>
+        <a-box position="0.3 0.2 -0.3"  width="0.08" height="0.4" depth="0.08" color="#4A2E20"></a-box>
+        <a-box position="-0.3 0.2 0.3"  width="0.08" height="0.4" depth="0.08" color="#4A2E20"></a-box>
+        <a-box position="0.3 0.2 0.3"   width="0.08" height="0.4" depth="0.08" color="#4A2E20"></a-box>
+      </a-entity>
+    </a-entity>
+
+    <!-- Camera: W A S D to move, mouse drag to look -->
+    <a-entity position="0 0 0.6" rotation="-18 0 0">
+      <a-camera position="0 1.6 0"></a-camera>
+    </a-entity>
+
+    <a-sky color="#DCEAF2"></a-sky>
+  </a-scene>
+</body>
+</html>
